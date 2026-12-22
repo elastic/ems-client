@@ -54,8 +54,8 @@
     "@types/node": "24.19.4",
     "@types/semver": "7.8.0",
     "@types/topojson-specification": "1.0.5",
-    "@typescript-eslint/eslint-plugin": "8.74.0",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
     "babel-jest": "30.5.2",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
@@ -66,7 +66,7 @@
     "prettier": "3.10.2",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.75.0"
   },
   "resolutions": {
     "**/glob": "^15.0.0",
