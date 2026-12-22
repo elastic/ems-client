@@ -4,8 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
+
+## [8.8.2] - 2026-12-22
 ### Fixed
 - Use `import type` for `ParsedUrlQueryInput` from `querystring`, so the compiled output does not import the Node.js `querystring` module. Browser bundlers such as Vite warn that the module is externalized
+
+### Changed
+- Upgraded maplibre-gl from v6.4.1 to v6.22.0 #1327
+- Update dependencies (search PRs for `is:pr is:merged label:dependencies merged:2026-10-30..2026-12-22`)
 
 ## [8.8.1] - 2026-10-29
 ### Fixed
