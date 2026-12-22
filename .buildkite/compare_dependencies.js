@@ -19,7 +19,10 @@ const kibanaPackageUrl = `https://raw.githubusercontent.com/elastic/kibana/${bra
 
 // Dependencies that are allowed to be ahead of Kibana, with the reason.
 // Remove an entry once Kibana catches up.
-const IGNORED_DEPENDENCIES = {};
+const IGNORED_DEPENDENCIES = {
+  'maplibre-gl':
+    'ahead of Kibana main until elastic/kibana#235579 lands and bumps maplibre-gl',
+};
 
 const processDependency = function (dependency, srcDeps, dstDeps, dstDevDeps) {
   if (!(dependency in dstDeps) && !(dependency in dstDevDeps)) {
